@@ -1,5 +1,5 @@
-Change dot-cursor to .cursor
-change example-env to .env
+### Change dot-cursor to .cursor
+###  change example-env to .env
 
-run server.py
-Prompt: Format test.md as a polished PDF
+### run server.py
+### Prompt: Format test.md as a polished PDF
